@@ -10,7 +10,7 @@ Sanitized Riffusion/Riffusion pitch for live streaming wrapper
 
 ## CURRENT STATUS
 ✅ All files committed locally
-✅ Backed up to /storage/emulated/0/root_2025/
+✅ Backed up to /sdcard/root_2025/
 ✅ PITCH_SLIDES.txt created (7 slides)
 ✅ SUBMISSION_EMAIL.txt ready
 
@@ -27,7 +27,7 @@ Sanitized Riffusion/Riffusion pitch for live streaming wrapper
 
 ## FILES LOCATION
 ~/claude-live-wrapper/
-/storage/emulated/0/root_2025/claude-live-wrapper/
+/sdcard/root_2025/claude-live-wrapper/
 
 ## KEY METRICS TO REMEMBER
 - 3x watch time (24.7min vs 8.2min)
